@@ -1,0 +1,78 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>LOGISPHERE AI – Supply Chain Intelligence &amp; Digital Twin</title>
+<meta name="claude:search" content="Project website for LOGISPHERE AI, a student-built supply chain intelligence and digital twin platform. Presents a fictional Surat textile manufacturer as the demo company, five modules (control tower, demand forecasting, supplier risk, disruption simulator, decision assistant) and an interactive scenario demo. All data is synthetic. Resembles a portfolio or capstone project landing page.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#f5f7fb;--card:#fff;--line:#dbe1ea;--tx:#16202f;--mut:#56667d;--teal:#0d9488;--red:#dc2626;--blue:#2563eb;--hero:#0b1220;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0b1220;--card:#111b2e;--line:#1f2c45;--tx:#e5e9f0;--mut:#94a3b8;--teal:#2dd4bf;--red:#ef4444;--blue:#3b82f6}}
+html{scroll-behavior:smooth;scroll-padding-top:70px}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
+header{position:sticky;top:0;z-index:5;background:var(--hero);padding:10px 16px;padding-top:calc(10px + env(safe-area-inset-top,0px));display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+header b{color:#fff;margin-right:auto}header a{color:#cbd5e1;text-decoration:none;font-size:.9rem}header a:hover{color:#2dd4bf}
+.w{max-width:1050px;margin:auto;padding:0 18px}.hero{background:linear-gradient(160deg,#0b1220,#12304a);color:#fff;padding:64px 0 56px}
+.hero h1{font-size:clamp(2rem,6vw,3.2rem);margin:0 0 6px}.hero p{max-width:640px;color:#cbd5e1;font-size:1.1rem}
+.chip{display:inline-block;border:1px solid #334155;border-radius:99px;padding:3px 12px;font-size:.8rem;color:#cbd5e1;margin-bottom:14px}
+.btn{display:inline-block;background:#2dd4bf;color:#06201c;font-weight:600;padding:10px 20px;border-radius:8px;text-decoration:none;margin:8px 10px 0 0}.btn.o{background:transparent;color:#fff;border:1px solid #475569}
+section{padding:46px 0}h2{font-size:1.6rem;margin:0 0 6px}.sub{color:var(--mut);margin:0 0 22px;max-width:700px}
+.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}.c{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px}
+.c h3{margin:0 0 4px;font-size:1.02rem}.c p{margin:0;color:var(--mut);font-size:.93rem}.n{font-size:1.9rem;font-weight:700;color:var(--teal)}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}.tabs button{background:var(--card);color:var(--tx);border:1px solid var(--line);border-radius:8px;padding:8px 12px;cursor:pointer;font:inherit;font-size:.9rem}
+.tabs button.on{background:var(--teal);color:#fff;border-color:var(--teal)}.res{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin-top:12px}
+.res .c small{color:var(--mut);text-transform:uppercase;font-size:.7rem;letter-spacing:.04em}.res .c b{display:block;font-size:1.5rem}
+.tag{display:inline-block;background:var(--card);border:1px solid var(--line);border-radius:6px;padding:3px 10px;margin:3px;font-size:.85rem}
+.warn{border-left:4px solid var(--red)}ul{padding-left:20px;margin:6px 0}code,pre{background:var(--card);border:1px solid var(--line);border-radius:8px}code{padding:1px 6px}pre{padding:14px;overflow-x:auto;font-size:.88rem}
+footer{border-top:1px solid var(--line);padding:26px 0;color:var(--mut);font-size:.88rem;text-align:center}
+</style></head><body>
+<header><b>🧭 LOGISPHERE AI</b><a href="#problem">Problem</a><a href="#company">Demo company</a><a href="#modules">Modules</a><a href="#demo">Live demo</a><a href="#tech">Tech</a><a href="#limits">Limitations</a><a href="#run">Run it</a></header>
+<div class="hero"><div class="w"><span class="chip">Student project · all data is synthetic</span>
+<h1>LOGISPHERE AI</h1><p>An AI-powered supply chain intelligence and digital twin platform that helps a small manufacturer see what is happening, predict what is coming, and test “what if” before it happens.</p>
+<a class="btn" href="#demo">Try the scenario demo</a><a class="btn o" href="#run">Run the full app</a></div></div>
+
+<section id="problem"><div class="w"><h2>The problem</h2><p class="sub">Small and medium manufacturers often run purchasing on spreadsheets and instinct. When a supplier is late or demand jumps, they find out after stock has run out.</p>
+<div class="g"><div class="c"><h3>Stock surprises</h3><p>Too little stock stops production; too much ties up cash.</p></div><div class="c"><h3>Unreliable suppliers</h3><p>Late deliveries and defects are rarely tracked in one place.</p></div><div class="c"><h3>No safe way to test</h3><p>Managers cannot rehearse a supplier shutdown or a price spike.</p></div></div></div></section>
+
+<section id="company" style="background:var(--card)"><div class="w"><h2>The demo company</h2><p class="sub">A fictional Surat-based textile manufacturer used as the case study. Nothing here is a real business or real record.</p>
+<div class="g" id="stats"></div><p style="margin-top:18px"><b>Product categories:</b> <span class="tag">Raw Yarn</span><span class="tag">Grey Fabric</span><span class="tag">Dyes &amp; Chemicals</span><span class="tag">Finished Fabric</span><span class="tag">Packaging</span></p>
+<p class="sub">Demand has a festive-season peak around Diwali, suppliers differ in reliability and quality, and stock levels vary from nearly empty to overstocked. The data is generated with a fixed random seed, so anyone can reproduce it exactly.</p></div></section>
+
+<section id="modules"><div class="w"><h2>Five modules</h2><p class="sub">Every figure is calculated from a SQLite database; nothing is hardcoded.</p><div class="g">
+<div class="c"><h3>1 · Control Tower</h3><p>KPIs, charts, filters and alerts: inventory value, on-time delivery, delayed shipments, stockout risk.</p></div>
+<div class="c"><h3>2 · Demand &amp; Inventory</h3><p>Forecasts compared on a hidden hold-out, safety stock, reorder points and suggested order quantities.</p></div>
+<div class="c"><h3>3 · Supplier Risk</h3><p>A transparent weighted score from delivery, delay, quality, cost, dependency and lead-time variability.</p></div>
+<div class="c"><h3>4 · Digital Twin</h3><p>Simulate shutdowns, delays, demand surges, shortages and price changes, then compare responses.</p></div>
+<div class="c"><h3>5 · Decision Assistant</h3><p>Rule-based answers with reasoning, trade-offs and assumptions. It never changes data without confirmation.</p></div></div></div></section>
+
+<section id="demo" style="background:var(--card)"><div class="w"><h2>Scenario demo</h2><p class="sub">Pick a disruption. These are results from the app’s simulator over 12 weeks on the demo company, compared with its normal baseline. They show how the model behaves, not what would happen in reality.</p>
+<div class="tabs" id="tabs"></div><div class="c"><h3 id="st"></h3><p id="sd"></p></div><div class="res" id="res"></div><p id="sn" style="color:var(--mut);font-size:.9rem"></p>
+<h3 style="margin-top:26px">Example response comparison: largest supplier down 6 weeks</h3><div class="c" id="resp"></div></div></section>
+
+<section id="tech"><div class="w"><h2>How it is built</h2><div class="g">
+<div class="c"><h3>Stack</h3><p>Python, Pandas, NumPy, scikit-learn, SQLAlchemy, SQLite, Plotly, Streamlit, Pytest.</p></div>
+<div class="c"><h3>Layers</h3><p>UI pages → analytics, models and simulation logic → database. The UI never computes business rules.</p></div>
+<div class="c"><h3>Forecasting</h3><p>Moving average, seasonal naive and Random Forest, scored with MAE and RMSE on a chronological hold-out to avoid data leakage.</p></div>
+<div class="c"><h3>Quality</h3><p>103 automated tests cover the database, formulas, models, simulation, filters, the assistant and every page.</p></div></div></div></section>
+
+<section id="limits" style="background:var(--card)"><div class="w"><h2>Honest limitations</h2><div class="c warn"><ul>
+<li>All data is synthetic; results reflect the generator’s assumptions, not a real business.</li>
+<li>The risk score is a weighted index with judgment-based weights, not a calibrated probability.</li>
+<li>The Random Forest does not always beat the simple baselines; the app shows all models and lets the data decide.</li>
+<li>The simulator is a deterministic operational model, not a validated digital twin.</li>
+<li>Planned, not built: PDF reports, inventory redistribution, an LLM assistant.</li></ul></div></div></section>
+
+<section id="run"><div class="w"><h2>Run the full app</h2><p class="sub">This page is a showcase. The interactive app with filters, forecasting and the simulator controls runs locally with Streamlit.</p>
+<pre>python -m venv .venv
+source .venv/bin/activate      # Windows: .venv\Scripts\activate
+pip install -r requirements.txt
+streamlit run streamlit_app.py</pre><p><b>Author:</b> Dax Chiragbhai Patel · B.E. (AI/ML), C.K. Pithawala College of Engineering and Technology, Surat.</p></div></section>
+<footer>LOGISPHERE AI · a student portfolio project · synthetic data only</footer>
+<script>
+const D={"sc": [{"n": "Largest supplier shuts down", "d": "Lalbhai Fabric Finishers unavailable for 6 weeks", "fin": 1665049, "delay": 2.9, "b": 3, "s": 6, "new": ["Printed Saree Fabric", "Dyed Georgette", "Digital Print Crepe"], "unmet": 71150}, {"n": "Transport delay", "d": "+7 days on every shipment", "fin": 695630, "delay": 7.0, "b": 3, "s": 11, "new": ["Polyester POY 150D", "Cotton Blend Yarn 40s", "Grey Satin", "Caustic Soda", "Printed Saree Fabric", "Embroidered Dress Material", "Dyed Georgette", "Digital Print Crepe"], "unmet": 52731}, {"n": "Festive demand surge", "d": "+40% demand for 8 weeks", "fin": 13695614, "delay": 0.0, "b": 3, "s": 6, "new": ["Polyester POY 150D", "Cotton Blend Yarn 40s", "Grey Satin", "Caustic Soda"], "unmet": 7208}, {"n": "Dye shortage", "d": "Only 50% of Dyes & Chemicals orders delivered for 8 weeks", "fin": 1564956, "delay": 0.0, "b": 3, "s": 3, "new": [], "unmet": 0}, {"n": "Cost inflation", "d": "+15% procurement cost on everything", "fin": 5883005, "delay": 0.0, "b": 3, "s": 3, "new": [], "unmet": 0}, {"n": "Stock loss", "d": "30% of on-hand stock lost (fire, damage, miscount)", "fin": 8536864, "delay": 0.0, "b": 3, "s": 4, "new": ["Cotton Blend Yarn 40s"], "unmet": 1963}, {"n": "Two things at once", "d": "Demand +40% (8w) and transport +7 days", "fin": 15302191, "delay": 7.0, "b": 3, "s": 15, "new": ["Polyester POY 150D", "Viscose Yarn 120D", "Cotton Blend Yarn 40s", "Grey Crepe", "Grey Satin", "Reactive Dye Blue", "Caustic Soda", "Sizing Chemical", "Printed Saree Fabric", "Embroidered Dress Material", "Dyed Georgette", "Digital Print Crepe"], "unmet": 113588}], "k": {"total_inventory_value": 29871010.5, "inventory_turnover": 6.53, "stockout_risk_count": 1.0, "reorder_count": 0.0, "overstock_count": 5.0, "excess_inventory_value": 6909422.77, "active_suppliers": 12.0, "total_orders": 465.0, "pending_shipments": 14.0, "delayed_shipments": 5.0, "on_time_delivery_pct": 83.59, "avg_lead_time_days": 9.78, "total_demand": 9723528.0}, "sup": [{"name": "Mumbai Dyestuff Imports", "score": 63.0, "cls": "High", "late": 37.5, "defect": 2.36, "share": 3.3}, {"name": "Udhna Synthetics", "score": 47.2, "cls": "Medium", "late": 20.5, "defect": 3.36, "share": 19.2}, {"name": "Bhatar Textile Processors", "score": 44.2, "cls": "Medium", "late": 24.0, "defect": 2.38, "share": 12.3}], "shut": [{"response": "Switch suppliers + safety stock x1.5", "total_cost": 52894599.0, "unmet_units": 31799.0, "saving_vs_no_response": 1451308.0}, {"response": "Switch to alternate suppliers", "total_cost": 52982601.0, "unmet_units": 38272.0, "saving_vs_no_response": 1363306.0}, {"response": "Increase safety stock x1.5", "total_cost": 54345449.0, "unmet_units": 72696.0, "saving_vs_no_response": 458.0}], "counts": {"suppliers": 12, "products": 20, "orders": 465, "demand_history": 3120}};
+const inr=x=>{const a=Math.abs(x),s=x<0?"-":"";return a>=1e7?s+"₹"+(a/1e7).toFixed(2)+" Cr":a>=1e5?s+"₹"+(a/1e5).toFixed(2)+" L":s+"₹"+Math.round(a).toLocaleString("en-IN")};
+const cn=D.counts;
+document.getElementById("stats").innerHTML=[[cn.suppliers,"suppliers"],[cn.products,"products, 5 categories"],[cn.orders,"purchase orders"],[cn.demand_history.toLocaleString(),"weekly demand records (3 years)"],[inr(D.k.total_inventory_value),"inventory value today"]].map(([n,l])=>`<div class="c"><div class="n">${n}</div><p>${l}</p></div>`).join("");
+const tabs=document.getElementById("tabs");
+function show(i){const s=D.sc[i];[...tabs.children].forEach((b,j)=>b.classList.toggle("on",i==j));
+st.textContent=s.n;sd.textContent=s.d;
+res.innerHTML=`<div class="c"><small>Financial impact</small><b>${inr(s.fin)}</b></div><div class="c"><small>Products with stockouts</small><b>${s.s}</b><span style="color:var(--mut)">baseline ${s.b}</span></div><div class="c"><small>Extra delay per order</small><b>${s.delay} d</b></div><div class="c"><small>Extra unmet demand</small><b>${s.unmet.toLocaleString()}</b><span style="color:var(--mut)">units</span></div>`;
+sn.textContent=s.new.length?"Newly short on stock: "+s.new.join(", "):"No product newly runs short in this scenario."}
+D.sc.forEach((s,i)=>{const b=document.createElement("button");b.textContent=s.n;b.onclick=()=>show(i);tabs.appendChild(b)});show(0);
+document.getElementById("resp").innerHTML="<ul>"+D.shut.map(r=>`<li><b>${r.response}</b>: total cost ${inr(r.total_cost)}${r.saving_vs_no_response>0?`, saves ${inr(r.saving_vs_no_response)} vs doing nothing`:""}</li>`).join("")+"</ul><p style='color:var(--mut);font-size:.88rem'>Lowest simulated cost first. A comparison of preset responses, not an optimiser.</p>";
+</script></body></html>
